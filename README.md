@@ -1,3 +1,4 @@
+<!--
 # Hi 👋 I'm Wenjun Tao
 
 **Big Data Engineer · Data Infrastructure**
@@ -20,3 +21,4 @@ Contributor to [Apache Celeborn](https://github.com/apache/celeborn), [Apache Pa
 ### Projects I Explore
 
 [Apache Spark](https://github.com/apache/spark) · [Apache Paimon](https://github.com/apache/paimon) · [Apache Gluten](https://github.com/apache/incubator-gluten) · [Velox](https://github.com/facebookincubator/velox) · [StarRocks](https://github.com/StarRocks/starrocks) · [Apache Flink](https://github.com/apache/flink) · [Presto](https://github.com/prestodb/presto) · [Trino](https://github.com/trinodb/trino)
+-->
